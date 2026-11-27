@@ -15,11 +15,12 @@ no cover.
 
 ```sh
 cliamp plugins install lararosekelley/cliamp-plugin-album-art
-cliamp plugins trust album-art
 ```
 
-cliamp runs a plugin only after you approve its exact contents, so run `trust`
-again after each update. Tested with cliamp 2.4.1.
+cliamp shows the plugin's hash and permissions and asks you to approve them;
+`--yes` approves without asking. It runs a plugin only while its contents match
+what you approved, so a copy you edit by hand needs
+`cliamp plugins trust album-art` again. Tested with cliamp 2.4.1.
 
 ## Configure
 
